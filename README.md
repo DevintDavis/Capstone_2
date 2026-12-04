@@ -53,3 +53,4 @@ Dallas’s low revenue before increasing marketing spending there.
 5. Restart the kernel and run all cells from top to bottom.
 
 ## Video Walkthrough
+https://drive.google.com/file/d/1V1OWhLOgdu2xlZmu26m5eFVJAay2WG2t/view?usp=sharing
